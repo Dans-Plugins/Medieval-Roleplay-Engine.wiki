@@ -1,0 +1,20 @@
+# Medieval Roleplay Engine Wiki
+## Useful Links For Server Owners and Players
+- [What is Medieval Roleplay Engine?](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/What-is-this%3F)
+- [User Guide (coming soon)](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Guide)
+- [List of Commands](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Commands)
+- [FAQ](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/FAQ)
+- [Major Version Changes](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Major-Version-Changes)
+- [Releases](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/releases)
+
+## Project Planning
+- [Notes for Developers (coming soon)](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Developer-Notes)
+- [Known Bugs](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
+- [Planned Features](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/issues?q=is%3Aopen+is%3Aissue+label%3AEpic)
+- [Planned Improvements](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement)
+
+## Experiencing a bug?
+Please fill out a bug report [here](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/issues?q=is%3Aissue+is%3Aopen+label%3Abug).
+
+## bStats
+You can view the bStats page for the plugin [here](https://bstats.org/plugin/bukkit/Medieval%20Roleplay%20Engine/8996).
