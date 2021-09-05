@@ -1,1 +1,2 @@
-(coming soon)
+# What is Medieval Roleplay Engine?
+Medieval Roleplay Engine is a minecraft plugin for players to use to roleplay more effectively. It currently supports Character Cards, Birds, Emotes, Dice, and different types of chats including local, global, whisper, and yell.
