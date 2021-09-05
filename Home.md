@@ -1,6 +1,6 @@
 # Medieval Roleplay Engine Wiki
 ## Useful Links For Server Owners and Players
-- [What is Medieval Roleplay Engine? (coming soon)](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/What-is-this%3F)
+- [What is Medieval Roleplay Engine?](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/What-is-this%3F)
 - [User Guide (coming soon)](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Guide)
 - [List of Commands (coming soon)](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Commands)
 - [FAQ (coming soon)](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/FAQ)
