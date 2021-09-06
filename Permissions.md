@@ -1,0 +1,27 @@
+# List of Permissions
+* rp.default
+* rp.admin
+* rp.card.*
+* rp.card.show
+* rp.card.show.others
+* rp.card.help
+* rp.card.name
+* rp.card.race
+* rp.card.subculture
+* rp.card.religion
+* rp.card.age
+* rp.card.gender
+* rp.card.forcesave
+* rp.card.forceload
+* rp.bird
+* rp.local
+* rp.rp
+* rp.global
+* rp.ooc
+* rp.emote
+* rp.me
+* rp.roll
+* rp.dice
+* rp.title
+* rp.whisper
+* rp.yell
