@@ -3,6 +3,7 @@
 - [What is Medieval Roleplay Engine?](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/What-is-this%3F)
 - [User Guide](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Guide)
 - [List of Commands](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Commands)
+- [List of Permissions](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Permissions)
 - [FAQ](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/FAQ)
 - [Config Options](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Config-Options) (coming soon)
 - [List of Placeholders](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Placeholders) (coming soon)
