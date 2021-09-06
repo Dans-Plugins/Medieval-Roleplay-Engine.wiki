@@ -4,6 +4,8 @@
 - [User Guide](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Guide)
 - [List of Commands](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Commands)
 - [FAQ](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/FAQ)
+- [Config Options]() (coming soon)
+- [List of Placeholders]() (coming soon)
 - [Major Version Changes](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Major-Version-Changes)
 - [Releases](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/releases)
 
