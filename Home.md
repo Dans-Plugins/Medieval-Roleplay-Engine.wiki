@@ -6,7 +6,7 @@
 - [List of Permissions](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Permissions)
 - [FAQ](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/FAQ)
 - [Config Options](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Config-Options) (coming soon)
-- [List of Placeholders](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Placeholders) (coming soon)
+- [List of Placeholders](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Placeholders)
 - [Major Version Changes](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/wiki/Major-Version-Changes)
 - [Releases](https://github.com/dmccoystephenson/Medieval-Roleplay-Engine/releases)
 
